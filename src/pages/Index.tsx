@@ -107,7 +107,7 @@ const Index = () => {
                   manually cross-reference both sources to identify discrepancies.
                 </p>
                 <p>
-                  This process took <strong className="text-foreground">4–6 hours per week</strong>, was
+                  This process took <strong className="text-foreground">20–25 hours per week</strong>, was
                   error-prone, and often delayed payroll and client reporting. There was no automated
                   way to detect when hours didn't match between systems.
                 </p>
