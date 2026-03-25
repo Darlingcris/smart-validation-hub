@@ -1,8 +1,7 @@
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { SectionLabel } from "@/components/SectionLabel";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
-import galleryValidation from "@/assets/gallery-validation.png";
+import galleryHero from "@/assets/gallery-spreadsheet-new.png";
 import galleryClickup from "@/assets/gallery-clickup.png";
 import galleryDashboard from "@/assets/gallery-dashboard.png";
 import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
@@ -26,8 +25,8 @@ interface GalleryGroup {
 }
 
 const featured: GalleryItem = {
-  src: gallerySpreadsheet,
-  label: "Hours Comparison",
+  src: galleryHero,
+  label: "Data Validation Pipeline",
   desc: "ClickUp vs DataStudio side-by-side comparison with automated status validation — the core output of the pipeline.",
 };
 
@@ -52,7 +51,6 @@ const groups: GalleryGroup[] = [
   {
     title: "Data Validation",
     items: [
-      { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
       { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
     ],
   },
