@@ -233,7 +233,8 @@ const Index = () => {
       {/* Footer */}
       <footer className="border-t border-border py-8">
         <div className="container max-w-4xl mx-auto px-6 text-center text-sm text-muted-foreground">
-          <p>Data Validation & Automation Pipeline — Portfolio Case Study</p>
+          <p>Data Validation & Automation Pipeline</p>
+          <p className="mt-1">Automating data validation between systems and reducing manual work by 80%</p>
         </div>
       </footer>
     </div>
