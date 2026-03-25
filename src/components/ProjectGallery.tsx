@@ -43,7 +43,7 @@ const groups: GalleryGroup[] = [
     title: "System Interface",
     items: [
       { src: galleryMenuClickup, label: "ClickUp Hours Menu", desc: "Apps Script custom menu for managing ClickUp hours data" },
-      { src: galleryMenuAdmin, label: "Admin Panel", desc: "User ID management and configuration in the admin panel" },
+      { src: galleryMenuAdmin, label: "Admin Panel", desc: "Centralized control for user mapping and system configuration" },
     ],
   },
   {
