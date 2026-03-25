@@ -201,7 +201,7 @@ const Index = () => {
         <AnimatedSection>
           <SectionLabel label="Gallery" />
           <h2 className="text-2xl sm:text-3xl font-bold mb-8">Project screenshots</h2>
-          <div className="grid sm:grid-cols-2 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {gallery.map((item, i) => (
               <AnimatedSection key={item.label} delay={i * 0.08}>
                 <div className="group bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all">
