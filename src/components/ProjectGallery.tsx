@@ -36,7 +36,6 @@ const groups: GalleryGroup[] = [
     items: [
       { src: galleryAtualizarDatas, label: "Bulk Date Update", desc: "Update all employees' hours for multiple selected dates at once" },
       { src: galleryProcessamento, label: "Processing Complete", desc: "Confirmation dialog showing processed dates and updated records" },
-      { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder sent via Slack integration" },
     ],
   },
   {
@@ -46,6 +45,7 @@ const groups: GalleryGroup[] = [
       { src: galleryMenuAdmin, label: "Admin Panel", desc: "User ID management and configuration in the admin panel" },
       { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for automated notifications" },
       { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
+      { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder sent via Slack integration" },
     ],
   },
   {
