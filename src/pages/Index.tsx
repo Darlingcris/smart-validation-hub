@@ -6,18 +6,7 @@ import {
   AlertTriangle, Zap, BarChart3, FileSpreadsheet, Code2, Send
 } from "lucide-react";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
-import galleryValidation from "@/assets/gallery-validation.png";
-import galleryClickup from "@/assets/gallery-clickup.png";
-import galleryDashboard from "@/assets/gallery-dashboard.png";
-import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
-import galleryMenuAdmin from "@/assets/gallery-menu-admin.png";
-import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
-import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
-import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
-import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
-import galleryProcessamento from "@/assets/gallery-processamento.png";
-import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
+import { ProjectGallery } from "@/components/ProjectGallery";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
@@ -37,20 +26,7 @@ const results = [
   { value: "Auto", label: "Automated team communication", icon: MessageSquare },
 ];
 
-const gallery = [
-  { src: galleryMenuClickup, label: "ClickUp Hours Menu", desc: "Apps Script menu for managing ClickUp hours data" },
-  { src: galleryMenuAdmin, label: "Admin ClickUp", desc: "User ID management in the admin panel" },
-  { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
-  { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
-  { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
-  { src: galleryAtualizarDatas, label: "Bulk Date Update", desc: "Update all employees' hours for multiple selected dates at once" },
-  { src: galleryProcessamento, label: "Processing Complete", desc: "Confirmation dialog showing processed dates and updated records" },
-  { src: gallerySpreadsheet, label: "Hours Comparison", desc: "ClickUp vs DataStudio side-by-side with automated status validation" },
-  { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
-  { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
-  { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
-  { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
-];
+
 
 
 const Index = () => {
@@ -204,30 +180,7 @@ const Index = () => {
         </AnimatedSection>
 
         {/* Gallery */}
-        <AnimatedSection>
-          <SectionLabel label="Gallery" />
-          <h2 className="text-2xl sm:text-3xl font-bold mb-8">Project screenshots</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {gallery.map((item, i) => (
-              <AnimatedSection key={item.label} delay={i * 0.08}>
-                <div className="group bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all">
-                  <div className="aspect-video overflow-hidden bg-muted flex items-center justify-center">
-                    <img
-                      src={item.src}
-                      alt={item.label}
-                      loading="lazy"
-                      className="max-w-full max-h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
-                    />
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-semibold text-sm mb-1">{item.label}</h3>
-                    <p className="text-xs text-muted-foreground">{item.desc}</p>
-                  </div>
-                </div>
-              </AnimatedSection>
-            ))}
-          </div>
-        </AnimatedSection>
+        <ProjectGallery />
       </main>
 
       {/* Footer */}
