@@ -121,21 +121,23 @@ const Index = () => {
         {/* Solution */}
         <AnimatedSection>
           <SectionLabel label="The Solution" />
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6">An end-to-end automated pipeline</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">⚙️ Solution</h2>
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card space-y-4">
             <p className="text-muted-foreground leading-relaxed">
-              I designed and built an automated validation pipeline that runs on a scheduled trigger,
-              pulling data from multiple sources, merging and validating it, and sending results
-              directly to the team. The pipeline integrates:
+              I designed and implemented an end-to-end automated data pipeline to eliminate manual validation processes and ensure data consistency across systems.
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-              {["ClickUp API", "BigQuery", "Google Sheets", "Google Apps Script", "Slack Integration", "Looker Studio"].map((item) => (
-                <div key={item} className="flex items-center gap-2 text-sm font-medium text-foreground">
-                  <Code2 className="w-3.5 h-3.5 text-primary shrink-0" />
-                  {item}
-                </div>
-              ))}
-            </div>
+            <p className="text-muted-foreground leading-relaxed">
+              The pipeline extracts time tracking data from ClickUp via API, combines it with analytical data from BigQuery, and processes everything within Google Sheets using custom logic built in Google Apps Script.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              A validation layer compares both datasets in real time, identifying discrepancies and highlighting inconsistencies automatically.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              To ensure fast resolution, the system triggers personalized Slack notifications to each user with missing or incorrect entries, improving communication and accountability across the team.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              The entire workflow is fully automated and scalable, including dynamic user handling for new entries without manual configuration.
+            </p>
           </div>
         </AnimatedSection>
 
