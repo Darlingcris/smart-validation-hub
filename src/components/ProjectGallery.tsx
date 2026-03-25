@@ -1,8 +1,7 @@
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { SectionLabel } from "@/components/SectionLabel";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
-import galleryValidation from "@/assets/gallery-validation.png";
+import galleryHero from "@/assets/gallery-spreadsheet-new.png";
 import galleryClickup from "@/assets/gallery-clickup.png";
 import galleryDashboard from "@/assets/gallery-dashboard.png";
 import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
