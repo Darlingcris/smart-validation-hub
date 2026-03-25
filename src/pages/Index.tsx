@@ -121,7 +121,7 @@ const Index = () => {
         {/* Solution */}
         <AnimatedSection>
           <SectionLabel label="The Solution" />
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6">⚙️ Solution</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Solution</h2>
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card space-y-4">
             <p className="text-muted-foreground leading-relaxed">
               I designed and implemented an end-to-end automated data pipeline to eliminate manual validation processes and ensure data consistency across systems.
