@@ -6,35 +6,15 @@ import {
   AlertTriangle, Zap, BarChart3, FileSpreadsheet, Code2, Send
 } from "lucide-react";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.jpg";
-import gallerySlack from "@/assets/gallery-slack.jpg";
-import galleryDashboard from "@/assets/gallery-dashboard.jpg";
-import galleryValidation from "@/assets/gallery-validation.jpg";
-
-const techStack = [
-  "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
-];
-
-const flowSteps = [
-  { icon: Database, title: "Extract from ClickUp", desc: "Pull time-tracking data via ClickUp API using Apps Script triggers" },
-  { icon: BarChart3, title: "Query BigQuery", desc: "Run SQL queries against the data warehouse to retrieve billing hours" },
-  { icon: FileSpreadsheet, title: "Merge in Sheets", desc: "Combine both datasets in a structured Google Sheets workbook" },
-  { icon: AlertTriangle, title: "Validate Data", desc: "Automatically flag discrepancies between ClickUp and BigQuery records" },
-  { icon: Send, title: "Slack Alerts", desc: "Send automated notifications to the team channel with validation results" },
-];
-
-const results = [
-  { value: "80%", label: "Reduction in manual analysis time", icon: Clock },
-  { value: "99.2%", label: "Improved data accuracy rate", icon: CheckCircle },
-  { value: "Auto", label: "Automated team communication", icon: MessageSquare },
-];
-
-const gallery = [
-  { src: gallerySpreadsheet, label: "Spreadsheet Comparison", desc: "ClickUp vs BigQuery hours side-by-side with conditional formatting" },
-  { src: galleryValidation, label: "Validation Column", desc: "Automated TRUE/FALSE validation with formula-based checks" },
-  { src: gallerySlack, label: "Slack Alert Example", desc: "Automated Slack notifications showing validation summaries" },
-  { src: galleryDashboard, label: "Looker Studio Dashboard", desc: "Interactive dashboard for monitoring worked hours analytics" },
-];
+import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
+import galleryValidation from "@/assets/gallery-validation.png";
+import galleryClickup from "@/assets/gallery-clickup.png";
+import galleryDashboard from "@/assets/gallery-dashboard.png";
+import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
+import galleryMenuAdmin from "@/assets/gallery-menu-admin.png";
+import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
+import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
+import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 
 const Index = () => {
   return (
