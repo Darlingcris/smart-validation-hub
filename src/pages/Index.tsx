@@ -36,15 +36,15 @@ const results = [
 ];
 
 const gallery = [
-  { src: gallerySpreadsheet, label: "Hours Comparison", desc: "ClickUp vs DataStudio side-by-side with automated status validation" },
-  { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
-  { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
-  { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
   { src: galleryMenuClickup, label: "ClickUp Hours Menu", desc: "Apps Script menu for managing ClickUp hours data" },
   { src: galleryMenuAdmin, label: "Admin ClickUp", desc: "User ID management in the admin panel" },
   { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
   { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
   { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
+  { src: gallerySpreadsheet, label: "Hours Comparison", desc: "ClickUp vs DataStudio side-by-side with automated status validation" },
+  { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
+  { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
+  { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
   { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
 ];
 
