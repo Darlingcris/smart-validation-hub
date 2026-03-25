@@ -56,7 +56,7 @@ const groups: GalleryGroup[] = [
   {
     title: "Outputs",
     items: [
-      { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
+      { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated notification sent to users with missing or incorrect time entries" },
     ],
   },
 ];
