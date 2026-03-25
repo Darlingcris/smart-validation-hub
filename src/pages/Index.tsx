@@ -70,6 +70,28 @@ const Index = () => {
           </p>
         </AnimatedSection>
 
+        {/* Business Impact */}
+        <AnimatedSection>
+          <SectionLabel label="Business Impact" />
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">🚀 Business Impact</h2>
+          <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
+            <ul className="space-y-3">
+              {[
+                "Reduced manual analysis time by 80%",
+                "Improved data consistency across systems",
+                "Eliminated repetitive validation tasks",
+                "Automated internal communication via Slack",
+                "Increased operational efficiency",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-muted-foreground">
+                  <CheckCircle className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                  <span className="leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </AnimatedSection>
+
         {/* Problem */}
         <AnimatedSection>
           <SectionLabel label="The Problem" />
