@@ -43,6 +43,7 @@ const gallery = [
   { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
   { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
   { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
+  { src: galleryAtualizarDatas, label: "Bulk Date Update", desc: "Update all employees' hours for multiple selected dates at once" },
   { src: galleryProcessamento, label: "Processing Complete", desc: "Confirmation dialog showing processed dates and updated records" },
   { src: gallerySpreadsheet, label: "Hours Comparison", desc: "ClickUp vs DataStudio side-by-side with automated status validation" },
   { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
