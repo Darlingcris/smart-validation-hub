@@ -12,6 +12,7 @@ import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
 import galleryProcessamento from "@/assets/gallery-processamento.png";
 import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
+import galleryMenuBar from "@/assets/gallery-menu-bar.png";
 
 interface GalleryItem {
   src: string;
