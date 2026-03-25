@@ -17,6 +17,7 @@ import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
 import galleryProcessamento from "@/assets/gallery-processamento.png";
+import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
