@@ -27,8 +27,8 @@ interface GalleryGroup {
 
 const featured: GalleryItem = {
   src: galleryHero,
-  label: "Data Validation Pipeline",
-  desc: "ClickUp vs DataStudio side-by-side comparison with automated status validation — the core output of the pipeline.",
+  label: "Hours Comparison",
+  desc: "Automated validation between ClickUp and BigQuery with real-time discrepancy detection.",
 };
 
 const groups: GalleryGroup[] = [
