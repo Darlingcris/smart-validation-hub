@@ -6,10 +6,15 @@ import {
   AlertTriangle, Zap, BarChart3, FileSpreadsheet, Code2, Send
 } from "lucide-react";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.jpg";
-import gallerySlack from "@/assets/gallery-slack.jpg";
-import galleryDashboard from "@/assets/gallery-dashboard.jpg";
-import galleryValidation from "@/assets/gallery-validation.jpg";
+import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
+import galleryValidation from "@/assets/gallery-validation.png";
+import galleryClickup from "@/assets/gallery-clickup.png";
+import galleryDashboard from "@/assets/gallery-dashboard.png";
+import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
+import galleryMenuAdmin from "@/assets/gallery-menu-admin.png";
+import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
+import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
+import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
@@ -30,11 +35,17 @@ const results = [
 ];
 
 const gallery = [
-  { src: gallerySpreadsheet, label: "Spreadsheet Comparison", desc: "ClickUp vs BigQuery hours side-by-side with conditional formatting" },
-  { src: galleryValidation, label: "Validation Column", desc: "Automated TRUE/FALSE validation with formula-based checks" },
-  { src: gallerySlack, label: "Slack Alert Example", desc: "Automated Slack notifications showing validation summaries" },
-  { src: galleryDashboard, label: "Looker Studio Dashboard", desc: "Interactive dashboard for monitoring worked hours analytics" },
+  { src: gallerySpreadsheet, label: "Comparação de Horas", desc: "ClickUp vs DataStudio lado a lado com validação automática de status" },
+  { src: galleryValidation, label: "Coluna de Validação", desc: "Validação com múltiplos status: ✅ OK, ⚠️ Alerta, 📝 Apontar, 🔴 Rever" },
+  { src: galleryClickup, label: "Horas no ClickUp", desc: "Visualização de horas trabalhadas por dia no ClickUp com barras coloridas" },
+  { src: galleryDashboard, label: "Dashboard de Horas", desc: "Painel com horas por data e totais acumulados por funcionário" },
+  { src: galleryMenuClickup, label: "Menu ClickUp Horas", desc: "Menu do Apps Script para gerenciar dados de horas do ClickUp" },
+  { src: galleryMenuAdmin, label: "Admin ClickUp", desc: "Atualização de IDs de usuários no painel administrativo" },
+  { src: galleryMenuSlack, label: "Slack IDs", desc: "Atualização da lista de usuários do Slack para notificações" },
+  { src: galleryMenuMensagens, label: "Envio de Mensagens", desc: "Envio automatizado de lembretes de apontamento via Slack" },
+  { src: galleryMenuValidacao, label: "Validação de Horas", desc: "Análise e validação de horas pela seleção de funcionários" },
 ];
+
 
 const Index = () => {
   return (
@@ -190,7 +201,7 @@ const Index = () => {
         <AnimatedSection>
           <SectionLabel label="Gallery" />
           <h2 className="text-2xl sm:text-3xl font-bold mb-8">Project screenshots</h2>
-          <div className="grid sm:grid-cols-2 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {gallery.map((item, i) => (
               <AnimatedSection key={item.label} delay={i * 0.08}>
                 <div className="group bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all">
