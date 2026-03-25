@@ -9,7 +9,7 @@ import {
 import { ProjectGallery } from "@/components/ProjectGallery";
 
 const techStack = [
-  "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
+  "ClickUp API", "BigQuery", "Google Sheets", "Google Apps Script", "Slack API", "Looker Studio",
 ];
 
 const flowSteps = [
