@@ -226,6 +226,52 @@ const Index = () => {
 
         {/* Gallery */}
         <ProjectGallery />
+
+        {/* Final Result */}
+        <AnimatedSection>
+          <SectionLabel label="Final Result" />
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Final Result</h2>
+          <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card space-y-4">
+            <p className="text-muted-foreground leading-relaxed">
+              This project demonstrates the ability to design and implement scalable data solutions that improve operational efficiency, ensure data accuracy, and support better decision-making.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              By automating a previously manual process, the solution reduced workload, minimized errors, and improved team communication through real-time alerts.
+            </p>
+          </div>
+        </AnimatedSection>
+
+        {/* Let's Connect */}
+        <AnimatedSection>
+          <SectionLabel label="Let's Connect" />
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Let's Connect</h2>
+          <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
+            <div className="flex flex-col gap-4">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Code2 className="w-5 h-5 text-primary shrink-0" />
+                <span className="leading-relaxed">View code on GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/darling-cristiane-56130221a/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <span className="text-primary shrink-0">💼</span>
+                <span className="leading-relaxed">LinkedIn</span>
+              </a>
+              <div className="flex items-center gap-3 text-muted-foreground">
+                <Send className="w-5 h-5 text-primary shrink-0" />
+                <span className="leading-relaxed">Open to Junior Data Analyst roles — <strong className="text-foreground">48991939644</strong></span>
+              </div>
+            </div>
+          </div>
+        </AnimatedSection>
       </main>
 
       {/* Footer */}
