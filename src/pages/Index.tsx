@@ -45,6 +45,7 @@ const gallery = [
   { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
   { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
   { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
+  { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
 ];
 
 
