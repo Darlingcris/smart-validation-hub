@@ -16,6 +16,37 @@ import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
 import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 
+const techStack = [
+  "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
+];
+
+const flowSteps = [
+  { icon: Database, title: "Extract from ClickUp", desc: "Pull time-tracking data via ClickUp API using Apps Script triggers" },
+  { icon: BarChart3, title: "Query BigQuery", desc: "Run SQL queries against the data warehouse to retrieve billing hours" },
+  { icon: FileSpreadsheet, title: "Merge in Sheets", desc: "Combine both datasets in a structured Google Sheets workbook" },
+  { icon: AlertTriangle, title: "Validate Data", desc: "Automatically flag discrepancies between ClickUp and BigQuery records" },
+  { icon: Send, title: "Slack Alerts", desc: "Send automated notifications to the team channel with validation results" },
+];
+
+const results = [
+  { value: "80%", label: "Reduction in manual analysis time", icon: Clock },
+  { value: "99.2%", label: "Improved data accuracy rate", icon: CheckCircle },
+  { value: "Auto", label: "Automated team communication", icon: MessageSquare },
+];
+
+const gallery = [
+  { src: gallerySpreadsheet, label: "Comparação de Horas", desc: "ClickUp vs DataStudio lado a lado com validação automática de status" },
+  { src: galleryValidation, label: "Coluna de Validação", desc: "Validação com múltiplos status: ✅ OK, ⚠️ Alerta, 📝 Apontar, 🔴 Rever" },
+  { src: galleryClickup, label: "Horas no ClickUp", desc: "Visualização de horas trabalhadas por dia no ClickUp com barras coloridas" },
+  { src: galleryDashboard, label: "Dashboard de Horas", desc: "Painel com horas por data e totais acumulados por funcionário" },
+  { src: galleryMenuClickup, label: "Menu ClickUp Horas", desc: "Menu do Apps Script para gerenciar dados de horas do ClickUp" },
+  { src: galleryMenuAdmin, label: "Admin ClickUp", desc: "Atualização de IDs de usuários no painel administrativo" },
+  { src: galleryMenuSlack, label: "Slack IDs", desc: "Atualização da lista de usuários do Slack para notificações" },
+  { src: galleryMenuMensagens, label: "Envio de Mensagens", desc: "Envio automatizado de lembretes de apontamento via Slack" },
+  { src: galleryMenuValidacao, label: "Validação de Horas", desc: "Análise e validação de horas pela seleção de funcionários" },
+];
+
+
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
