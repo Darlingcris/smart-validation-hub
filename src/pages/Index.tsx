@@ -73,7 +73,7 @@ const Index = () => {
         {/* Business Impact */}
         <AnimatedSection>
           <SectionLabel label="Business Impact" />
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6">🚀 Business Impact</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Business Impact</h2>
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
             <ul className="space-y-3">
               {[
