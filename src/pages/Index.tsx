@@ -16,6 +16,7 @@ import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
 import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
 import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
+import galleryProcessamento from "@/assets/gallery-processamento.png";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
@@ -40,6 +41,7 @@ const gallery = [
   { src: galleryMenuAdmin, label: "Admin ClickUp", desc: "User ID management in the admin panel" },
   { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
   { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
+  { src: galleryProcessamento, label: "Processing Complete", desc: "Confirmation dialog showing processed dates and updated records" },
   { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
   { src: gallerySpreadsheet, label: "Hours Comparison", desc: "ClickUp vs DataStudio side-by-side with automated status validation" },
   { src: galleryValidation, label: "Validation Column", desc: "Multi-status validation: ✅ OK, ⚠️ Alert, 📝 Pending, 🔴 Review" },
