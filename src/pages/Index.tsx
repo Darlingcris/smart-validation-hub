@@ -265,10 +265,13 @@ const Index = () => {
                 <span className="text-primary shrink-0">💼</span>
                 <span className="leading-relaxed">LinkedIn</span>
               </a>
-              <div className="flex items-center gap-3 text-muted-foreground">
+              <a
+                href="mailto:darlingcristianes@gmail.com"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
                 <Send className="w-5 h-5 text-primary shrink-0" />
-                <span className="leading-relaxed">Open to Junior Data Analyst roles — <strong className="text-foreground">48991939644</strong></span>
-              </div>
+                <span className="leading-relaxed">Open to Junior Data Analyst roles — <strong className="text-foreground">darlingcristianes@gmail.com</strong></span>
+              </a>
             </div>
           </div>
         </AnimatedSection>
