@@ -187,7 +187,7 @@ const Index = () => {
         {/* Results */}
         <AnimatedSection>
           <SectionLabel label="Results" />
-          <h2 className="text-2xl sm:text-3xl font-bold mb-8">Measurable impact</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-8">Operational Efficiency Gains</h2>
           <div className="grid sm:grid-cols-3 gap-4">
             {results.map((r, i) => (
               <AnimatedSection key={r.label} delay={i * 0.1}>
