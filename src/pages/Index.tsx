@@ -6,18 +6,7 @@ import {
   AlertTriangle, Zap, BarChart3, FileSpreadsheet, Code2, Send
 } from "lucide-react";
 
-import gallerySpreadsheet from "@/assets/gallery-spreadsheet.png";
-import galleryValidation from "@/assets/gallery-validation.png";
-import galleryClickup from "@/assets/gallery-clickup.png";
-import galleryDashboard from "@/assets/gallery-dashboard.png";
-import galleryMenuClickup from "@/assets/gallery-menu-clickup.png";
-import galleryMenuAdmin from "@/assets/gallery-menu-admin.png";
-import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
-import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
-import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
-import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
-import galleryProcessamento from "@/assets/gallery-processamento.png";
-import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
+import { ProjectGallery } from "@/components/ProjectGallery";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
