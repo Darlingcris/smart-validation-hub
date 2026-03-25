@@ -166,7 +166,28 @@ const Index = () => {
           </div>
         </AnimatedSection>
 
-        {/* Tech Stack */}
+        {/* Challenges & Technical Decisions */}
+        <AnimatedSection>
+          <SectionLabel label="Challenges" />
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Challenges & Technical Decisions</h2>
+          <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
+            <ul className="space-y-3">
+              {[
+                "Designed logic to match user IDs across different systems (ClickUp and Slack)",
+                "Handled inconsistencies between API data and database records",
+                "Built a scalable validation system adaptable to new users automatically",
+                "Optimized data comparison to reduce processing time",
+                "Structured automation to ensure reliability and avoid manual intervention",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3 text-muted-foreground">
+                  <Zap className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                  <span className="leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </AnimatedSection>
+
         <AnimatedSection>
           <SectionLabel label="Tech Stack" />
           <h2 className="text-2xl sm:text-3xl font-bold mb-6">Technologies used</h2>
