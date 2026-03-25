@@ -15,6 +15,7 @@ import galleryMenuAdmin from "@/assets/gallery-menu-admin.png";
 import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
 import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
+import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
 
 const techStack = [
   "SQL", "BigQuery", "Google Sheets", "Apps Script", "API Integration", "Slack",
@@ -44,6 +45,7 @@ const gallery = [
   { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for notifications" },
   { src: galleryMenuMensagens, label: "Message Sending", desc: "Automated time-tracking reminder via Slack" },
   { src: galleryMenuValidacao, label: "Hours Validation", desc: "Analyze and validate hours by employee selection" },
+  { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
 ];
 
 
