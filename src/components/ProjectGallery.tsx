@@ -52,12 +52,12 @@ const groups: GalleryGroup[] = [
     title: "Data Validation",
     items: [
       { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
+      { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
     ],
   },
   {
     title: "Outputs",
     items: [
-      { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
       { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated Slack bot notifying team about pending time entries" },
     ],
   },
