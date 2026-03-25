@@ -42,6 +42,7 @@ const groups: GalleryGroup[] = [
   {
     title: "System Interface",
     items: [
+      { src: galleryMenuBar, label: "Custom Menu Bar", desc: "Apps Script custom menus integrated into Google Sheets toolbar" },
       { src: galleryMenuClickup, label: "ClickUp Hours Menu", desc: "Apps Script custom menu for managing ClickUp hours data" },
       { src: galleryMenuAdmin, label: "Admin Panel", desc: "User ID management and configuration in the admin panel" },
       { src: galleryMenuSlack, label: "Slack IDs", desc: "Slack user list update for automated notifications" },
