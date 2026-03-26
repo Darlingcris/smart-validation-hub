@@ -28,7 +28,7 @@ interface GalleryGroup {
 const featured: GalleryItem = {
   src: galleryHero,
   label: "Hours Comparison",
-  desc: "Automated validation between ClickUp and BigQuery with real-time discrepancy detection.",
+  desc: "Automated validation between System A and System B with real-time discrepancy detection.",
 };
 
 const groups: GalleryGroup[] = [
