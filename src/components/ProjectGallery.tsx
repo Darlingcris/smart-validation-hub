@@ -35,34 +35,64 @@ const groups: GalleryGroup[] = [
   {
     title: "System Interface",
     items: [
-      { src: galleryMenuSystemA, label: "System A Menu", desc: "Apps Script custom menu for managing System A hours data" },
+      {
+        src: galleryMenuSystemA,
+        label: "System A Menu",
+        desc: "Apps Script custom menu for managing System A hours data",
+      },
     ],
   },
   {
     title: "Automation",
     items: [
-      { src: galleryAtualizarDatas, label: "Bulk Date Update", desc: "Update all employees' hours for multiple selected dates at once" },
-      { src: galleryProcessamento, label: "Processing Complete", desc: "Confirmation dialog showing processed dates and updated records" },
+      {
+        src: galleryAtualizarDatas,
+        label: "Bulk Date Update",
+        desc: "Update all employees' hours for multiple selected dates at once",
+      },
+      {
+        src: galleryProcessamento,
+        label: "Processing Complete",
+        desc: "Confirmation dialog showing processed dates and updated records",
+      },
     ],
   },
   {
     title: "Data Validation",
     items: [
-      { src: galleryClickup, label: "System A Hours", desc: "Daily worked hours visualization in System A with color-coded bars" },
-      { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
+      {
+        src: galleryClickup,
+        label: "System A Hours",
+        desc: "Daily worked hours visualization in System A with color-coded bars",
+      },
+      {
+        src: galleryDashboard,
+        label: "Hours Dashboard",
+        desc: "Panel with hours per date and accumulated totals per employee",
+      },
     ],
   },
   {
     title: "Outputs",
     items: [
-      { src: gallerySystemCDates, label: "System C – Date Selection", desc: "Interface to select up to 3 dates for sending automated reminders" },
-      { src: gallerySystemCAlert, label: "System C – Reminder Sent", desc: "Automated notification sent to users with pending appointments" },
+      {
+        src: gallerySystemCDates,
+        label: "Reminder Interface – Date Selection",
+        desc: "Interface to select up to 3 dates for sending automated reminders",
+      },
+      {
+        src: gallerySystemCAlert,
+        label: "Reminder Sent – Automated Notification",
+        desc: "Automated notification sent to users with pending appointments",
+      },
     ],
   },
 ];
 
 const GalleryCard = ({ item, className = "" }: { item: GalleryItem; className?: string }) => (
-  <div className={`group bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 ${className}`}>
+  <div
+    className={`group bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300 ${className}`}
+  >
     <div className="overflow-hidden bg-muted flex items-center justify-center">
       <img
         src={item.src}
