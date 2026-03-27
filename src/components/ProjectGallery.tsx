@@ -55,7 +55,8 @@ const groups: GalleryGroup[] = [
   {
     title: "Outputs",
     items: [
-      { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated notification sent to users with missing or incorrect time entries" },
+      { src: gallerySystemCDates, label: "System C – Date Selection", desc: "Interface to select up to 3 dates for sending automated reminders" },
+      { src: gallerySystemCAlert, label: "System C – Reminder Sent", desc: "Automated notification sent to users with pending appointments" },
     ],
   },
 ];
