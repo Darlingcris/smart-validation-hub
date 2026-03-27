@@ -2,22 +2,49 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { SectionLabel } from "@/components/SectionLabel";
 import {
-  Database, ArrowRight, Clock, CheckCircle, MessageSquare,
-  AlertTriangle, Zap, BarChart3, FileSpreadsheet, Code2, Send
+  Database,
+  ArrowRight,
+  Clock,
+  CheckCircle,
+  MessageSquare,
+  AlertTriangle,
+  Zap,
+  BarChart3,
+  FileSpreadsheet,
+  Code2,
+  Send,
 } from "lucide-react";
 
 import { ProjectGallery } from "@/components/ProjectGallery";
 
-const techStack = [
-  "ClickUp API", "BigQuery", "Google Sheets", "Google Apps Script", "Slack API", "Looker Studio",
-];
+const techStack = ["ClickUp API", "BigQuery", "Google Sheets", "Google Apps Script", "Slack API", "Looker Studio"];
 
 const flowSteps = [
-  { icon: Database, title: "Extract from System A", desc: "Pull time-tracking data via System A API using Apps Script triggers" },
-  { icon: BarChart3, title: "Query System B", desc: "Run SQL queries against the data warehouse to retrieve billing hours" },
-  { icon: FileSpreadsheet, title: "Merge in Sheets", desc: "Combine both datasets in a structured Google Sheets workbook" },
-  { icon: AlertTriangle, title: "Validate Data", desc: "Automatically flag discrepancies between System A and System B records" },
-  { icon: Send, title: "Slack Alerts", desc: "Send automated notifications to the team channel with validation results" },
+  {
+    icon: Database,
+    title: "Extract from System A",
+    desc: "Pull time-tracking data via System A API using Apps Script triggers",
+  },
+  {
+    icon: BarChart3,
+    title: "Query System B",
+    desc: "Run SQL queries against the data warehouse to retrieve billing hours",
+  },
+  {
+    icon: FileSpreadsheet,
+    title: "Merge in Sheets",
+    desc: "Combine both datasets in a structured Google Sheets workbook",
+  },
+  {
+    icon: AlertTriangle,
+    title: "Validate Data",
+    desc: "Automatically flag discrepancies between System A and System B records",
+  },
+  {
+    icon: Send,
+    title: "Slack Alerts",
+    desc: "Send automated notifications to the team channel with validation results",
+  },
 ];
 
 const results = [
@@ -25,9 +52,6 @@ const results = [
   { value: "99.2%", label: "Improved data accuracy rate", icon: CheckCircle },
   { value: "Auto", label: "Automated team communication", icon: MessageSquare },
 ];
-
-
-
 
 const Index = () => {
   return (
@@ -62,11 +86,11 @@ const Index = () => {
         {/* Summary */}
         <AnimatedSection>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl">
-            This project showcases a fully automated data validation pipeline built for a company
-            that needed to reconcile worked hours between <strong className="text-foreground">System A</strong> (project management)
-            and <strong className="text-foreground">System B</strong> (analytics).
-            The solution replaced a time-consuming manual process with a reliable, scheduled automation
-            that validates data integrity and alerts the team in real time.
+            This project showcases a fully automated data validation pipeline built for a company that needed to
+            reconcile worked hours between <strong className="text-foreground">System A</strong> (project management)
+            and <strong className="text-foreground">System B</strong> (analytics). The solution replaced a
+            time-consuming manual process with a reliable, scheduled automation that validates data integrity and alerts
+            the team in real time.
           </p>
         </AnimatedSection>
 
@@ -104,13 +128,13 @@ const Index = () => {
               <div className="space-y-3 text-muted-foreground leading-relaxed">
                 <p>
                   The operations team tracked worked hours in <strong className="text-foreground">System A</strong>,
-                  while billing and reporting relied on <strong className="text-foreground">System B</strong>. Every week, an analyst had to
-                  manually cross-reference both sources to identify discrepancies.
+                  while billing and reporting relied on <strong className="text-foreground">System B</strong>. Every
+                  week, an analyst had to manually cross-reference both sources to identify discrepancies.
                 </p>
                 <p>
-                  This process took <strong className="text-foreground">20–25 hours per week</strong>, was
-                  error-prone, and often delayed payroll and client reporting. There was no automated
-                  way to detect when hours didn't match between systems.
+                  This process took <strong className="text-foreground">20–25 hours per week</strong>, was error-prone,
+                  and often delayed payroll and client reporting. There was no automated way to detect when hours didn't
+                  match between systems.
                 </p>
               </div>
             </div>
@@ -123,19 +147,24 @@ const Index = () => {
           <h2 className="text-2xl sm:text-3xl font-bold mb-6">Solution</h2>
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card space-y-4">
             <p className="text-muted-foreground leading-relaxed">
-              I designed and implemented an end-to-end automated data pipeline to eliminate manual validation processes and ensure data consistency across systems.
+              I designed and implemented an end-to-end automated data pipeline to eliminate manual validation processes
+              and ensure data consistency across systems.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              The pipeline extracts time tracking data from System A via API, combines it with analytical data from System B, and processes everything within Google Sheets using custom logic built in Google Apps Script.
+              The pipeline extracts time tracking data from System A via API, combines it with analytical data from
+              System B, and processes everything within Google Sheets using custom logic built in Google Apps Script.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              A validation layer compares both datasets in real time, identifying discrepancies and highlighting inconsistencies automatically.
+              A validation layer compares both datasets in real time, identifying discrepancies and highlighting
+              inconsistencies automatically.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              To ensure fast resolution, the system triggers personalized Slack notifications to each user with missing or incorrect entries, improving communication and accountability across the team.
+              To ensure fast resolution, the system triggers personalized Slack notifications to each user with missing
+              or incorrect entries, improving communication and accountability across the team.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              The entire workflow is fully automated and scalable, including dynamic user handling for new entries without manual configuration.
+              The entire workflow is fully automated and scalable, including dynamic user handling for new entries
+              without manual configuration.
             </p>
           </div>
         </AnimatedSection>
@@ -232,10 +261,12 @@ const Index = () => {
           <h2 className="text-2xl sm:text-3xl font-bold mb-6">Final Result</h2>
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card space-y-4">
             <p className="text-muted-foreground leading-relaxed">
-              This project demonstrates the ability to design and implement scalable data solutions that improve operational efficiency, ensure data accuracy, and support better decision-making.
+              This project demonstrates the ability to design and implement scalable data solutions that improve
+              operational efficiency, ensure data accuracy, and support better decision-making.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              By automating a previously manual process, the solution reduced workload, minimized errors, and improved team communication through real-time alerts.
+              By automating a previously manual process, the solution reduced workload, minimized errors, and improved
+              team communication through real-time alerts.
             </p>
           </div>
         </AnimatedSection>
@@ -269,7 +300,18 @@ const Index = () => {
                 className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
               >
                 <Send className="w-5 h-5 shrink-0" />
-                <span className="leading-relaxed hover:underline">Open to Junior Data Analyst roles — darlingcristianes@gmail.com</span>
+                <span className="leading-relaxed hover:underline">
+                  Open to Junior Data Analyst roles — darlingcristianes@gmail.com
+                </span>
+              </a>
+              <a
+                href="https://github.com/Darlingcris/Resume/blob/main/Darling%20Cristiane%20-%20Curr%C3%ADculo.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <FileSpreadsheet className="w-5 h-5 shrink-0" />
+                <span className="leading-relaxed hover:underline">View Resume (PDF)</span>
               </a>
             </div>
           </div>
