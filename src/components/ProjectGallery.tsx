@@ -32,6 +32,12 @@ const featured: GalleryItem = {
 
 const groups: GalleryGroup[] = [
   {
+    title: "System Interface",
+    items: [
+      { src: galleryMenuSystemA, label: "System A Menu", desc: "Apps Script custom menu for managing System A hours data" },
+    ],
+  },
+  {
     title: "Automation",
     items: [
       { src: galleryAtualizarDatas, label: "Bulk Date Update", desc: "Update all employees' hours for multiple selected dates at once" },
@@ -39,16 +45,9 @@ const groups: GalleryGroup[] = [
     ],
   },
   {
-    title: "System Interface",
-    items: [
-      { src: galleryMenuClickup, label: "ClickUp Hours Menu", desc: "Apps Script custom menu for managing ClickUp hours data" },
-      { src: galleryMenuAdmin, label: "Admin Panel", desc: "Centralized control for user mapping and system configuration" },
-    ],
-  },
-  {
     title: "Data Validation",
     items: [
-      { src: galleryClickup, label: "ClickUp Hours", desc: "Daily worked hours visualization in ClickUp with color-coded bars" },
+      { src: galleryClickup, label: "System A Hours", desc: "Daily worked hours visualization in System A with color-coded bars" },
       { src: galleryDashboard, label: "Hours Dashboard", desc: "Panel with hours per date and accumulated totals per employee" },
     ],
   },
