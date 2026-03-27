@@ -8,10 +8,11 @@ import galleryMenuSystemA from "@/assets/gallery-menu-system-a.png";
 import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
 import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
-import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
 import galleryProcessamento from "@/assets/gallery-processamento.png";
 import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
 import galleryMenuBar from "@/assets/gallery-menu-bar.png";
+import gallerySystemCDates from "@/assets/gallery-system-c-dates.png";
+import gallerySystemCAlert from "@/assets/gallery-system-c-alert.png";
 
 interface GalleryItem {
   src: string;
