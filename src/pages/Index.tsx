@@ -63,8 +63,8 @@ const Index = () => {
         <AnimatedSection>
           <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl">
             This project showcases a fully automated data validation pipeline built for a company
-            that needed to reconcile worked hours between <strong className="text-foreground">ClickUp</strong> (project management)
-            and <strong className="text-foreground">BigQuery / Looker Studio</strong> (analytics).
+            that needed to reconcile worked hours between <strong className="text-foreground">System A</strong> (project management)
+            and <strong className="text-foreground">System B</strong> (analytics).
             The solution replaced a time-consuming manual process with a reliable, scheduled automation
             that validates data integrity and alerts the team in real time.
           </p>
@@ -103,9 +103,8 @@ const Index = () => {
               </div>
               <div className="space-y-3 text-muted-foreground leading-relaxed">
                 <p>
-                  The operations team tracked worked hours in <strong className="text-foreground">ClickUp</strong>,
-                  while billing and reporting relied on <strong className="text-foreground">BigQuery</strong> and{" "}
-                  <strong className="text-foreground">Looker Studio</strong>. Every week, an analyst had to
+                  The operations team tracked worked hours in <strong className="text-foreground">System A</strong>,
+                  while billing and reporting relied on <strong className="text-foreground">System B</strong>. Every week, an analyst had to
                   manually cross-reference both sources to identify discrepancies.
                 </p>
                 <p>
@@ -127,7 +126,7 @@ const Index = () => {
               I designed and implemented an end-to-end automated data pipeline to eliminate manual validation processes and ensure data consistency across systems.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              The pipeline extracts time tracking data from ClickUp via API, combines it with analytical data from BigQuery, and processes everything within Google Sheets using custom logic built in Google Apps Script.
+              The pipeline extracts time tracking data from System A via API, combines it with analytical data from System B, and processes everything within Google Sheets using custom logic built in Google Apps Script.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               A validation layer compares both datasets in real time, identifying discrepancies and highlighting inconsistencies automatically.
@@ -175,7 +174,7 @@ const Index = () => {
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
             <ul className="space-y-3">
               {[
-                "Designed logic to match user IDs across different systems (ClickUp and Slack)",
+                "Designed logic to match user IDs across different systems (System A and Slack)",
                 "Handled inconsistencies between API data and database records",
                 "Built a scalable validation system adaptable to new users automatically",
                 "Optimized data comparison to reduce processing time",
