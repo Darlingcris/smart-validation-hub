@@ -8,10 +8,11 @@ import galleryMenuSystemA from "@/assets/gallery-menu-system-a.png";
 import galleryMenuSlack from "@/assets/gallery-menu-slack.png";
 import galleryMenuMensagens from "@/assets/gallery-menu-mensagens.png";
 import galleryMenuValidacao from "@/assets/gallery-menu-validacao.png";
-import gallerySlackAlert from "@/assets/gallery-slack-alert.png";
 import galleryProcessamento from "@/assets/gallery-processamento.png";
 import galleryAtualizarDatas from "@/assets/gallery-atualizar-datas.png";
 import galleryMenuBar from "@/assets/gallery-menu-bar.png";
+import gallerySystemCDates from "@/assets/gallery-system-c-dates.png";
+import gallerySystemCAlert from "@/assets/gallery-system-c-alert.png";
 
 interface GalleryItem {
   src: string;
@@ -54,7 +55,8 @@ const groups: GalleryGroup[] = [
   {
     title: "Outputs",
     items: [
-      { src: gallerySlackAlert, label: "Slack Alert", desc: "Automated notification sent to users with missing or incorrect time entries" },
+      { src: gallerySystemCDates, label: "System C – Date Selection", desc: "Interface to select up to 3 dates for sending automated reminders" },
+      { src: gallerySystemCAlert, label: "System C – Reminder Sent", desc: "Automated notification sent to users with pending appointments" },
     ],
   },
 ];
