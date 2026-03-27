@@ -13,10 +13,10 @@ const techStack = [
 ];
 
 const flowSteps = [
-  { icon: Database, title: "Extract from ClickUp", desc: "Pull time-tracking data via ClickUp API using Apps Script triggers" },
-  { icon: BarChart3, title: "Query BigQuery", desc: "Run SQL queries against the data warehouse to retrieve billing hours" },
+  { icon: Database, title: "Extract from System A", desc: "Pull time-tracking data via System A API using Apps Script triggers" },
+  { icon: BarChart3, title: "Query System B", desc: "Run SQL queries against the data warehouse to retrieve billing hours" },
   { icon: FileSpreadsheet, title: "Merge in Sheets", desc: "Combine both datasets in a structured Google Sheets workbook" },
-  { icon: AlertTriangle, title: "Validate Data", desc: "Automatically flag discrepancies between ClickUp and BigQuery records" },
+  { icon: AlertTriangle, title: "Validate Data", desc: "Automatically flag discrepancies between System A and System B records" },
   { icon: Send, title: "Slack Alerts", desc: "Send automated notifications to the team channel with validation results" },
 ];
 
