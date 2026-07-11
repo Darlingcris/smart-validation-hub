@@ -311,7 +311,25 @@ const Index = () => {
                 className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
               >
                 <FileSpreadsheet className="w-5 h-5 shrink-0" />
-                <span className="leading-relaxed hover:underline">View resume</span>
+                <span className="leading-relaxed hover:underline">View resume (English)</span>
+              </a>
+              <a
+                href="https://docs.google.com/document/d/1woC4oa9txYHwRTRDCdIdU74ptypXix4ReeBiTEftGV8/edit?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <FileSpreadsheet className="w-5 h-5 shrink-0" />
+                <span className="leading-relaxed hover:underline">Ver currículo (Português)</span>
+              </a>
+              <a
+                href="https://docs.google.com/document/d/1zEX0jjnNwSrtlvIw1HLHi3cBfEpWC8ECTF2vFbE6UrQ/edit?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <FileSpreadsheet className="w-5 h-5 shrink-0" />
+                <span className="leading-relaxed hover:underline">Visualizza curriculum (Italiano)</span>
               </a>
             </div>
           </div>
