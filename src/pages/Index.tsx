@@ -305,13 +305,13 @@ const Index = () => {
                 </span>
               </a>
               <a
-                href="https://github.com/Darlingcris/Resume/blob/main/Darling%20Cristiane%20-%20Curr%C3%ADculo.pdf"
+                href="https://docs.google.com/document/d/17QqZrBMWDxoaIKt3QiiU0IHxWewsk7h8RUvpcbWnw_E/edit?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
               >
                 <FileSpreadsheet className="w-5 h-5 shrink-0" />
-                <span className="leading-relaxed hover:underline">View Resume (PDF)</span>
+                <span className="leading-relaxed hover:underline">View resume</span>
               </a>
             </div>
           </div>
