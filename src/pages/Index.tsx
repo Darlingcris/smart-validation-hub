@@ -331,6 +331,15 @@ const Index = () => {
                 <FileSpreadsheet className="w-5 h-5 shrink-0" />
                 <span className="leading-relaxed hover:underline">Visualizza curriculum (Italiano)</span>
               </a>
+              <a
+                href="https://docs.google.com/document/d/13Nj8SQslm9_7KuvcW5uaf3l1oY-3MdLHhcRQbjveuyg/edit?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <FileSpreadsheet className="w-5 h-5 shrink-0" />
+                <span className="leading-relaxed hover:underline">Ver currículum (Español)</span>
+              </a>
             </div>
           </div>
         </AnimatedSection>
