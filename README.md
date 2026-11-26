@@ -1,5 +1,7 @@
 # Data Validation & Automation Pipeline — Case Study
 
+🇬🇧 **English** · 🇧🇷 [Português](README.pt.md)
+
 Portfolio page presenting a data validation pipeline that reconciles worked hours between a project management tool and a data warehouse, cutting manual analysis time by **70%**.
 
 **Live site:** https://smart-validation-hub.lovable.app
