@@ -1,6 +1,6 @@
 # Data Validation & Automation Pipeline — Case Study
 
-Portfolio page presenting a data validation pipeline that reconciles worked hours between a project management tool and a data warehouse, cutting manual analysis time by **80%**.
+Portfolio page presenting a data validation pipeline that reconciles worked hours between a project management tool and a data warehouse, cutting manual analysis time by **70%**.
 
 **Live site:** https://smart-validation-hub.lovable.app
 
@@ -22,7 +22,7 @@ I designed and built an automated pipeline that:
 
 | Metric | Result |
 | --- | --- |
-| Manual analysis time | Reduced by 80% |
+| Manual analysis time | Reduced by 70% |
 | Data accuracy | 99.2% |
 | Team communication | Fully automated via Slack |
 

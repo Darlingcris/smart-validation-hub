@@ -48,7 +48,7 @@ const flowSteps = [
 ];
 
 const results = [
-  { value: "80%", label: "Reduction in manual analysis time", icon: Clock },
+  { value: "70%", label: "Reduction in manual analysis time", icon: Clock },
   { value: "99.2%", label: "Improved data accuracy rate", icon: CheckCircle },
   { value: "Auto", label: "Automated team communication", icon: MessageSquare },
 ];
@@ -76,7 +76,7 @@ const Index = () => {
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl leading-relaxed">
               Automating data validation between systems and reducing manual work by{" "}
-              <span className="text-foreground font-semibold">80%</span>
+              <span className="text-foreground font-semibold">70%</span>
             </p>
           </AnimatedSection>
         </div>
@@ -101,7 +101,7 @@ const Index = () => {
           <div className="bg-card rounded-xl border border-border p-6 sm:p-8 shadow-card">
             <ul className="space-y-3">
               {[
-                "Reduced manual analysis time by 80%",
+                "Reduced manual analysis time by 70%",
                 "Improved data consistency across systems",
                 "Eliminated repetitive validation tasks",
                 "Automated internal communication via Slack",
@@ -349,7 +349,7 @@ const Index = () => {
       <footer className="border-t border-border py-8">
         <div className="container max-w-4xl mx-auto px-6 text-center text-sm text-muted-foreground">
           <p>Data Validation & Automation Pipeline</p>
-          <p className="mt-1">Automating data validation between systems and reducing manual work by 80%</p>
+          <p className="mt-1">Automating data validation between systems and reducing manual work by 70%</p>
         </div>
       </footer>
     </div>
