@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import { ProjectGallery } from "@/components/ProjectGallery";
+import opsToolCover from "@/assets/ops-tool-cover.png";
 
 const techStack = ["ClickUp API", "BigQuery", "Google Sheets", "Google Apps Script", "Slack API", "Looker Studio"];
 
@@ -269,6 +270,37 @@ const Index = () => {
               team communication through real-time alerts.
             </p>
           </div>
+        </AnimatedSection>
+
+        {/* Other Projects */}
+        <AnimatedSection>
+          <SectionLabel label="Other Projects" />
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">OPS Tool — built with AI</h2>
+          <a
+            href="https://github.com/Darlingcris/ferramenta-ops-estudo-de-caso/blob/main/README.en.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group block bg-card rounded-xl border border-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-300"
+          >
+            <div className="overflow-hidden bg-muted">
+              <img
+                src={opsToolCover}
+                alt="OPS Tool — operations system built with AI"
+                loading="lazy"
+                className="w-full h-auto group-hover:scale-[1.02] transition-transform duration-500"
+              />
+            </div>
+            <div className="p-5 sm:p-6">
+              <p className="text-muted-foreground leading-relaxed">
+                An internal operations system in production, used by the whole company: team, contracts, hours and
+                project schedules in one place, integrated with ClickUp, Slack, Gmail and Google Drive. Built with vibe
+                coding using Claude Code, from prototype to production (React, Java/Spring Boot, PostgreSQL).
+              </p>
+              <span className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-primary">
+                View case study on GitHub <ArrowRight className="w-4 h-4" />
+              </span>
+            </div>
+          </a>
         </AnimatedSection>
 
         {/* Let's Connect */}
