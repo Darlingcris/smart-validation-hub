@@ -1,6 +1,7 @@
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { SectionLabel } from "@/components/SectionLabel";
 
+import galleryCover from "@/assets/gallery-cover.png";
 import galleryHero from "@/assets/gallery-spreadsheet-new.png";
 import galleryClickup from "@/assets/gallery-clickup.png";
 import galleryDashboard from "@/assets/gallery-dashboard.png";
@@ -26,9 +27,9 @@ interface GalleryGroup {
 }
 
 const featured: GalleryItem = {
-  src: galleryHero,
-  label: "Hours Comparison",
-  desc: "Automated validation between System A and System B with real-time discrepancy detection.",
+  src: galleryCover,
+  label: "Smart Validation Hub",
+  desc: "Data validation and automation pipeline that reconciles worked hours between ClickUp and BigQuery, cutting manual validation time by 70%.",
 };
 
 const groups: GalleryGroup[] = [
@@ -60,6 +61,11 @@ const groups: GalleryGroup[] = [
   {
     title: "Data Validation",
     items: [
+      {
+        src: galleryHero,
+        label: "Hours Comparison",
+        desc: "Automated validation between System A and System B with real-time discrepancy detection",
+      },
       {
         src: galleryClickup,
         label: "System A Hours",
